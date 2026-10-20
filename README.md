@@ -17,7 +17,9 @@ WordPress Developer | Plugin Development | Frontend Developer
   <li><b>Orange Home Health Inc.</b> (<a href="https://orangehomehealthinc.com/">orangehomehealthinc.com</a>) — redesigned and launched a website for a Los Angeles home health agency: custom Roots Acorn + Blade theme, Tailwind CSS + Vite, ACF Pro blocks, Rank Math SEO, Contact Form 7 with nonce and honeypot protection, migration to GoDaddy, GitHub Actions / SSH deployment, critical CSS and optimized media. A mobile Lighthouse test scored 99 for Performance and 100 for Accessibility, Best Practices and SEO.</li>
   <li><b>Elite Dreams Home</b> (<a href="https://elitedreams.shop">elitedreams.shop</a>) — built a commercial website for a bedding brand: custom Roots Acorn + Blade theme, Tailwind CSS + Vite, ACF Pro block system, custom order flow with region/city and courier-delivery fields, a REST estimate endpoint and Telegram order notifications, GitHub Actions CI/CD, and performance tuning (AVIF, critical CSS, non-blocking assets, LCP / PageSpeed)</li>
   <li><b>Too Clean</b> (<a href="https://www.tooclean.ca">tooclean.ca</a>) — built the site for a Toronto cleaning company: custom Roots Acorn + Blade theme, Tailwind CSS + Vite, ACF Pro, Rank Math SEO, Cloudflare (CDN / Turnstile / bot rules), Canada-market consent &amp; privacy pages, GitHub Actions CI/CD (dev + prod)</li>
-  <li>Built a <b>custom leads &amp; booking-availability plugin</b> for Too Clean — admin lead inbox (statuses, bulk actions, inline editing), a calendar to open/close dates and time-slots on the public site, atomic slot reservation on booking, CSV / PDF export, and outbox-backed Telegram notifications</li>
+  <li>Built a <b>custom leads &amp; booking-availability plugin</b> for Too Clean — admin lead inbox (statuses, bulk actions, inline editing), a calendar to open/close dates and time-slots on the public site, atomic slot reservation on booking, CSV / PDF export, outbox-backed Telegram notifications, and records for completed cleaning visits, payments in CAD and repeat customers</li>
+  <li>Implemented <b>web analytics and conversion tracking for Too Clean</b> with GA4, Google Tag Manager, Google Search Console, Microsoft Clarity and Cloudflare Web Analytics. Added consent-based tracking, UTM attribution, a QA mode to suppress tracking during test visits, and calculator funnels showing starts, step drop-off and server-accepted booking requests.</li>
+  <li>Built <b>business reporting for Too Clean</b>: a Data Studio dashboard for traffic sources, geography, search queries, clicks, impressions, average positions, leads and recorded payments. Added daily Google Apps Script synchronisation of aggregate WordPress data to private Google Sheets through an authenticated read-only endpoint; confirmations, completed visits and payments are recorded by staff.</li>
   <li><b>Eco Happy Cleaning</b> (<a href="https://ecohappycleaning.ie">ecohappycleaning.ie</a>) — migrated a legacy Elementor site onto a custom Roots Acorn + Blade theme (Tailwind CSS + Vite, ACF Pro); set up GitHub Actions CI/CD (staging + production), SEO, Cloudflare (CDN, AI crawl control), post-hack cleanup, and integrated the booking flow with Jobber — production redesign rollout pending</li>
   <li><b>Tykhyi Dvir</b> (<a href="https://www.tykhyi-dvir.com.ua/">tykhyi-dvir.com.ua</a>) — a live real-estate project: rebuilding the theme on the modern stack (Roots Acorn + Blade, Tailwind CSS + Vite, ACF Pro), new features, UX and stability fixes</li>
   <li>Across projects: Roots Acorn + Blade, ACF Pro, Vite, Tailwind CSS, plus hosting, DNS, SSL and CI/CD deployment pipelines</li>
@@ -115,6 +117,15 @@ Author of programming books and coding problem collections available on Amazon.
   <li>Web performance optimization (Core Web Vitals / PageSpeed)</li>
 </ul>
 
+<b>Analytics &amp; SEO</b>
+<ul>
+  <li>GA4 and Google Tag Manager: event tracking, calculator funnels and server-accepted lead events</li>
+  <li>Google Search Console: search queries, impressions, clicks, average positions, sitemaps and indexing checks</li>
+  <li>Data Studio dashboards, Google Sheets and Google Apps Script reporting</li>
+  <li>Microsoft Clarity: session recordings, heatmaps and privacy masking</li>
+  <li>Consent-based tracking, UTM attribution and QA traffic exclusion</li>
+</ul>
+
 <b>Additional Knowledge</b>
 <ul>
   <li>Node.js (basic)</li>
@@ -141,3 +152,4 @@ Author of programming books and coding problem collections available on Amazon.
 📫 Telegram: <a href="https://t.me/ilya_ivasyk">t.me/ilya_ivasyk</a><br/>
 📄 Resume: <a href="https://www.work.ua/resumes/5359830/">Work.ua Profile</a>
 </p>
+
