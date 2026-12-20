@@ -13,6 +13,7 @@ WordPress Developer | Plugin Development | Frontend Developer
 
 <ul>
   <li>Developing a custom commercial WordPress plugin (in progress)</li>
+  <li><b>Svidoma Shop</b> (<a href="https://svidoma.shop/">svidoma.shop</a>) — online store for a Ukrainian women's clothing brand on WordPress + WooCommerce with a custom theme: product catalogue, colour/size variations, sale prices, cart, size guide and delivery &amp; payment pages. In progress: the store is live and is being finished and prepared for search indexing.</li>
   <li>Ongoing maintenance and support across all the projects below — updates, bug fixes, new features, security, performance, and dev/prod workflow via CI/CD</li>
   <li><b>Orange Home Health Inc.</b> (<a href="https://orangehomehealthinc.com/">orangehomehealthinc.com</a>) — redesigned and launched a website for a Los Angeles home health agency: custom Roots Acorn + Blade theme, Tailwind CSS + Vite, ACF Pro blocks, Rank Math SEO, Contact Form 7 with nonce and honeypot protection, migration to GoDaddy, GitHub Actions / SSH deployment, critical CSS and optimized media. A mobile Lighthouse test scored 99 for Performance and 100 for Accessibility, Best Practices and SEO.</li>
   <li><b>Too Clean</b> (<a href="https://www.tooclean.ca">tooclean.ca</a>) — built the site for a Toronto cleaning company: custom Roots Acorn + Blade theme, Tailwind CSS + Vite, ACF Pro, Rank Math SEO, Cloudflare (CDN / Turnstile / bot rules), Canada-market consent &amp; privacy pages, GitHub Actions CI/CD (dev + prod)</li>
@@ -53,6 +54,8 @@ WordPress Developer | Plugin Development | Frontend Developer
 <b>Projects:</b><br/>
 Elite Dreams Home – Bedding brand –
 <a href="https://elitedreams.shop">elitedreams.shop</a><br/>
+Svidoma Shop – Women's clothing store (WooCommerce, in progress) –
+<a href="https://svidoma.shop/">svidoma.shop</a><br/>
 Too Clean – Cleaning Company, Toronto –
 <a href="https://www.tooclean.ca">tooclean.ca</a><br/>
 Eco Happy Cleaning – Cleaning Company, Dublin –
